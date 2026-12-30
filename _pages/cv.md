@@ -12,7 +12,7 @@ redirect_from:
 Education
 ======
 * M.S. in Mathematics with Specialization in Analysis, New Mexico Institute of Mining and Technology, 2028 (expected)
-* B.S. in GitHub, GitHub University, 2027 (expected)
+* B.S. in Mathematics with Minor in Physics, New Mexico Institute of Mining and Technology, 2027 (expected)
 
 Work experience
 ======
