@@ -16,29 +16,37 @@ Education
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* Spring 2025 - Present: Undergraduate Mathematics Grader
+  * New Mexico Institute of Mining and Technology
+  * Graded homework assignments and prepared answer keys for several undergraduate mathematics courses.
+  * Classes graded include Calculus 1-3, Vector Analysis, Ordinary Differential Equations, Partial Differential Equations, and Probability and Statistics.
+  * Supervisor: Lynda Ballou
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Programming Languages:
+  * Python
+  * MATLAB
+  * R
+  * Maple
+  * Julia
+  * Rust
+* Miscellaneous Skills:
+  * Git
+  * LaTeX
+* Mathematical Skills:
+  * Real and complex analysis
+  * Differential geometry
+  * Spectral theory of operators
+  * Dynamical systems and bifurcation theory
+  * Lagrangian and Hamiltonian mechanics
+  * Probability and statistics
+  * Abstract algebra
+  * Spinor geometry
+* Research Skills:
+  * Mathematical literature review
+  * Technical scientific writing
+  * Research communication
 
 Publications
 ======
