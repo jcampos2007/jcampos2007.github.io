@@ -10,9 +10,9 @@ var addressPoints = [
     -118.2427676
   ],
   [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7879363,
-    -122.4075201
+    "Producing Partisan Gerrymanders Under the Define-Combine Procedure<br />Joint Mathematics Meetings, McCormick Place Lakeside Center; Chicago, IL, USA",
+    41.8755616,
+    -87.6244212
   ],
   [
     "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
