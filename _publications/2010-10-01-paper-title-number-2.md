@@ -2,6 +2,7 @@
 title: "Paper Title Number 2"
 collection: publications
 category: journals
+published: false # Hides this item completely from the site until you remove this line
 permalink: /publication/2010-10-01-paper-title-number-2
 excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
 date: 2010-10-01
