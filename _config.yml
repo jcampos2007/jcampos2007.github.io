@@ -26,10 +26,10 @@ author:
   avatar           : "saharah.JPG"
   name             : "Joaquin Campos"
   pronouns         : "he/him"  
-  bio              : "In progress"
+  bio              : "Accelerated B.S./M.S. Mathematics Student | Mathematical Physics Research | New Mexico Tech"
   location         : "Socorro, NM 87801"
   employer         : "New Mexico Institute of Mining and Technology"
-  uri              : "https://jcampos2007.github.io"
+  uri              : # "https://jcampos2007.github.io"
   email            : "joaquin.campos@student.nmt.edu" 
 
   # Academic websites
@@ -125,7 +125,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
