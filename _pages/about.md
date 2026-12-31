@@ -28,13 +28,13 @@ Spinor Geometry
 ------
 Yay 1
 
-Spectral Geometry of Manifolds
+Spectral Geometry
 ------
 Yay 2
 
 Mathematical Foundations of Quantum Mechanics
 ------
-Yay 3
+A well-known phenomenon in quantum theory is the collapse of the wavefunction, where the state vector, which may be a superposition of several eigenstates, is reduced to a single eigenstate due to the interaction of the quantum state with the external world; this interaction is called observation. When we make measurements on a quantum system (e.g. measuring the momentum), we inherently observe the system, causing it to collapse. What exactly drives this wavefunction collapse, though? The most widely accepted theory is the [Copenhagen Interpretation](https://en.wikipedia.org/wiki/Copenhagen_interpretation), Niels Bohr and Werner Heisenberg, treats collapse as a fundamental, unexplainable rule of nature. [Roger Penrose suggests](https://en.wikipedia.org/wiki/Penrose_interpretation) that collapse is driven by gravity and the curvature of spacetime. The work conducted by [Roberto Niardi under supervision of Dr. Avramidi](https://drive.google.com/file/d/1i-_wCkF4eYnKY6-jcgeH-MxOAeEI6Xv8/view) suggests that the Hilbert spaces that quantum states live on are themselves intrinsically curved by the mass and energy of the system. As a result, for quantum-scale systems where the mass is small, the curvature is negligible, and thus the Hilbert manifold is approximately a vector space, which gives rise to the principle of superposition. At macroscopic scales, however, non-negligible curvature introduces intrinsic nonlinearities into the dynamics, causing specific modes to diverge and naturally inducing wavefunction collapse.
 
 Dynamics and Chaos Theory on Manifolds
 -----
