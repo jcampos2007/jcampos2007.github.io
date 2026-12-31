@@ -2,7 +2,7 @@
 title: "Undergraduate Grader - Department of Mathematics"
 collection: teaching
 type: "Grader"
-permalink: /teaching/grading
+permalink: /teaching/grading-nmt/
 venue: "New Mexico Institute of Mining and Technology, Department of Mathematics"
 date: 2026-08-17
 location: "Socorro, NM, USA"
