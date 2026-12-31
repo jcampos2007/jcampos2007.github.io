@@ -2,7 +2,7 @@
 title: "Producing Partisan Gerrymanders Under the Define-Combine Procedure"
 collection: talks
 type: "Talk"
-permalink: /talks/2027-01-14-producing-partisan-gerrymanders-dcp
+permalink: /talks/2027-01-14-producing-partisan-gerrymanders-dcp/
 venue: "Joint Mathematics Meetings, McCormick Place Lakeside Center"
 date: 2027-01-14
 location: "Chicago, IL, USA"
