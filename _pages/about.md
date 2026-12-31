@@ -9,6 +9,11 @@ redirect_from:
 
 !!THIS WEBSITE IS CURRENTLY UNDER CONSTRUCTION!!
 
+Hello! I am currently an accelerated B.S./M.S. student in Mathematics with a specialization in Analysis and minor in Physics at New Mexico Tech. My long-term goal is to earn a Ph.D. in Mathematical Physics and to pursue a career as a professor. My coursework reflects this interdisciplinary focus across mathematics, computation, and theoretical physics:
+
+- **Completed:** Complex Analysis, Systems of ODEs, Bifurcation Theory, Introductory Differential Geometry, two semesters of Computational Physics, Introductory Abstract Algebra, First semester of Methods of Mathematical Physics, Basic Concepts of Analysis, Intermediate Mechanics, and Electricity & Magnetism.
+- **Upcoming (Spring 2027):** Second semester of Methods of Mathematical Physics, Real Analysis, Functional Analysis, Nonlinear Dynamics and Chaos, Radiation & Optics, and Introductory Quantum Theory.
+
 Research
 ======
 My first research experience was with the [MCURE](https://www.coloradocollege.edu/academics/dept/mathcs/mcure/mcure2026.html) team at Colorado College during Summer 2026. The core focus of the program was applying mathematical and computational methods to answer questions about fairness and representation in electoral systems. My group included myself and two other students (Finn Braun, Julien Lee) from Colorado College, and we worked on the Define-Combine Procedure (DCP), originally proposed by Palmer, Schneer, and DeLuca in 2022. DCP was originally proposed as a more fair alternative to the Unilateral Redistricting Procedure (URP), allowing two opposing parties to both contribute to an electoral map. Suppose a region must be $$N$$ population-balanced districts. The first player, called the Definer, divides the region into $$2N$$ population-balanced subdistricts, i.e. "defining" the underlying map; the second player, called the Combiner, then "combines" pairs of neighboring subdistricts, resulting in the final districting map. In their [original paper](https://www.cambridge.org/core/journals/political-analysis/article/partisan-solution-to-partisan-gerrymandering-the-definecombine-procedure/B0792DD0A49332944F2AF5FF6828E275), Palmer, Schneer, and DeLuca acknowledge that this method confers a systemic "Definer's advantage"; that is, the Definer holds more map-drawing power than the Combiner. My group shows that in a continuous setting and in a limited discrete setting, DCP and URP perform exactly identically, with the unilateral power going to the Definer. We produced lower bounds for the number of safe seats both parties can achieve as Definer in all 44 states with at least two congressional districts.
@@ -17,7 +22,7 @@ My current research with [Dr. Ivan Avramidi](https://sites.google.com/nmt.edu/av
 
 Interests
 ======
-Yay
+The motivation of my interests can be broadly summarized by one main question: how does the geometry of a manifold affect the physics that can occur on it? This question is multifaceted and overloaded -- there are many ways in which the geometry affects the physics. In relativity, the "force" of gravity is not considered a force at all, but rather is the curvature of our 3-dimensional space, with trajectories of objects following geodesics (subject, of course, to other forces when applicable). On Lorentzian manifolds, there is an intrinsic causal structure induced by the metric, in which directions can be labelled as either timelike, lightlike, or spacelike. By Noether's theorem, isometries of the space correspond to conservation laws.
 
 Spinor Geometry
 ------
