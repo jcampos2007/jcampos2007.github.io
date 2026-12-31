@@ -13,21 +13,25 @@ var $hlinks = $('#site-nav .hidden-links');
 
 var breaks = [];
 
+function getItemsWidth() {
+  var width = 0;
+  $vlinks.children().each(function () {
+    // 'false' ignores the margin-right: auto gap so it only counts actual tab widths
+    width += $(this).outerWidth(false);
+  });
+  return width;
+}
+
 function updateNav() {
 
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
-  var totalItemsWidth = 0;
-  $vlinks.children().each(function () {
-    totalItemsWidth += $(this).outerWidth(true);
-  });
-  
   // The visible list is overflowing the nav
-  if (totalItemsWidth > availableSpace) {
+  if (getItemsWidth() > availableSpace) {
 
-    while ($vlinks.width() > availableSpace && $vlinks.children("*:not(.persist)").length > 0) {
-      // Record the width of the list
-      breaks.push($vlinks.width());
+    while (getItemsWidth() > availableSpace && $vlinks.children("*:not(.persist)").length > 0) {
+      // Record the true width of the items
+      breaks.push(getItemsWidth());
 
       // Move item to the hidden list
       $vlinks.children("*:not(.persist)").last().prependTo($hlinks);
@@ -59,6 +63,20 @@ function updateNav() {
       $hlinks.addClass('hidden');
     }
   }
+
+  // Keep counter updated
+  $btn.attr("count", breaks.length);
+
+  // update masthead height and the body/sidebar top padding
+  var mastheadHeight = $('.masthead').height();
+  $('body').css('padding-top', mastheadHeight + 'px');
+  if ($(".author__urls-wrapper button").is(":visible")) {
+    $(".sidebar").css("padding-top", "");
+  } else {
+    $(".sidebar").css("padding-top", mastheadHeight + "px");
+  }
+
+}
 
   // Keep counter updated
   $btn.attr("count", breaks.length);
