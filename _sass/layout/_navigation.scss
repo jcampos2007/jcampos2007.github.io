@@ -182,7 +182,7 @@
   a,
   #theme-toggle > button {
     display: block;
-    margin: 0 1rem;
+    margin: 0 0.65rem; // used to be 1rem
     padding: 0.5rem 0;
     color: var(--global-masthead-link-color);
     text-decoration: none;
