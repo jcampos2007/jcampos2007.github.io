@@ -12,10 +12,12 @@ redirect_from:
 Education
 ======
 * M.S. in Mathematics with Specialization in Analysis, New Mexico Institute of Mining and Technology
-  * May 2028 (expected) | GPA: 4.00/4.00
+  * May 2028 (expected)
+  * GPA: 4.00/4.00
   * Selected coursework: Bifurcation Theory, Methods of Mathematical Physics I/II, Functional Analysis, Nonlinear Dynamics and Chaos
 * B.S. in Mathematics with Minor in Physics, New Mexico Institute of Mining and Technology
-  * May 2027 (expected) | GPA: 3.90/4.00
+  * May 2027 (expected)
+  * GPA: 3.90/4.00
   * Selected coursework: Complex Analysis, Introductory Differential Geometry, Computational Physics I/II, Introductory Abstract Algebra, Real Analysis, Introductory Quantum Theory
 
 Work experience
