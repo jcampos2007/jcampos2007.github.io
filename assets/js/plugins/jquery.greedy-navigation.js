@@ -17,8 +17,13 @@ function updateNav() {
 
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
+  var totalItemsWidth = 0;
+  $vlinks.children().each(function () {
+    totalItemsWidth += $(this).outerWidth(true);
+  });
+  
   // The visible list is overflowing the nav
-  if ($vlinks.width() > availableSpace) {
+  if (totalItemsWidth > availableSpace) {
 
     while ($vlinks.width() > availableSpace && $vlinks.children("*:not(.persist)").length > 0) {
       // Record the width of the list
