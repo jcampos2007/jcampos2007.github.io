@@ -2,9 +2,9 @@
 title: "How much do redistricting reforms constrain a determined mapmaker?"
 collection: publications
 category: preprints
-permalink: /publications/2027-01-14-redistricting-reforms-mew/
+permalink: /publications/2222-02-22-redistricting-reforms-mew/
 excerpt: 'This paper is about different proposed redistricting reforms and their efficacy at producing fair outcomes under adversarial methods. These reforms are studied via the Marked Edge Walk, developed by author Atticus McWhorter. Compactness constraints are found to be ineffective; the Define-Combine Procedure is found to be ineffective; multimember districts are found to be somewhat effective.'
-date: 2027-01-14
+date: 2222-02-22
 venue: 'Manuscript in preparation'
 # slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
 # paperurl: 'https://academicpages.github.io/files/paper1.pdf'
