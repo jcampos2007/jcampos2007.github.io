@@ -174,6 +174,8 @@
 
 .greedy-nav {
   position: relative;
+  display: flex;
+  align-items: center;
   min-width: 250px;
   background: var(--global-bg-color);
 
@@ -205,16 +207,17 @@
   }
 
   .visible-links {
-    display: table;
+    display: flex;
     margin-left: auto;
+    flex: 1;
 
     li {
-      display: table-cell;
-      vertical-align: middle;
+      display: block;
 
       &:first-child {
         font-weight: bold;
         text-wrap: wrap;
+        margin-right: auto;
 
         a {
           margin-left: 0;
@@ -222,7 +225,8 @@
       }
 
       &:last-child {
-        a {
+        a,
+        button {
           margin-right: 0;
         }
       }
