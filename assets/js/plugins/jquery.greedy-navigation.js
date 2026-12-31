@@ -13,25 +13,16 @@ var $hlinks = $('#site-nav .hidden-links');
 
 var breaks = [];
 
-function getItemsWidth() {
-  var width = 0;
-  $vlinks.children().each(function () {
-    // 'false' ignores the margin-right: auto gap so it only counts actual tab widths
-    width += $(this).outerWidth(false);
-  });
-  return width;
-}
-
 function updateNav() {
 
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
   // The visible list is overflowing the nav
-  if (getItemsWidth() > availableSpace) {
+  if ($vlinks.width() > availableSpace) {
 
-    while (getItemsWidth() > availableSpace && $vlinks.children("*:not(.persist)").length > 0) {
-      // Record the true width of the items
-      breaks.push(getItemsWidth());
+    while ($vlinks.width() > availableSpace && $vlinks.children("*:not(.persist)").length > 0) {
+      // Record the width of the list
+      breaks.push($vlinks.width());
 
       // Move item to the hidden list
       $vlinks.children("*:not(.persist)").last().prependTo($hlinks);
