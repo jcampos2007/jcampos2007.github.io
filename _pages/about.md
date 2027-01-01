@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-!!THIS WEBSITE IS CURRENTLY UNDER CONSTRUCTION!!
-
 Hello! I am currently an accelerated B.S./M.S. student in Mathematics with a specialization in Analysis and minor in Physics at New Mexico Tech. My long-term goal is to earn a Ph.D. in Mathematical Physics and to pursue a career as a professor. My coursework reflects this interdisciplinary focus across mathematics, computation, and theoretical physics:
 
 - **Completed:** Complex Analysis, Systems of ODEs, Bifurcation Theory, Introductory Differential Geometry, two semesters of Computational Physics, Introductory Abstract Algebra, First semester of Methods of Mathematical Physics, Basic Concepts of Analysis, Intermediate Mechanics, and Electricity & Magnetism.
