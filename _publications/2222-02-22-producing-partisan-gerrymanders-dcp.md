@@ -3,7 +3,7 @@ title: "Producing Partisan Gerrymanders Under the Define-Combine Procedure"
 collection: publications
 category: preprints
 permalink: /publications/2222-02-22-producing-partisan-gerrymanders-dcp/
-excerpt: "This paper is on the Define-Combine Procedure (DCP) proposed as a more fair alternative to unilateral redistricting. Our group showed that under certain conditions, DCP confers a definer's advantage exactly equivalent to that of unilateral redistricting, and computational results support this in the general case."
+excerpt: "This paper is on the Define-Combine Procedure (DCP), a political redistricting process proposed as a more fair alternative to unilateral redistricting. Our group showed that under certain conditions, DCP confers a definer's advantage exactly equivalent to that of unilateral redistricting, and computational results support this in the general case."
 date: 2222-02-22
 venue: 'Manuscript in preparation'
 # slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
