@@ -20,6 +20,15 @@ Education
   * GPA: 3.90/4.00
   * Selected coursework: Complex Analysis, Introductory Differential Geometry, Computational Physics I/II, Proof-based Linear Algebra, Introductory Abstract Algebra, Real Analysis, Introductory Quantum Theory
 
+Research experience
+======
+* Fall 2026 - Present: Directed Research in Mathematical Physics, New Mexico Institute of Mining and Technology
+  * Supervisor: Dr. Ivan Avramidi
+  * Directed study of spinor geometry on Riemannian 4-manifolds (Clifford algebras, spin connections, Weyl spinors, Dirac operators); reviewed and gave feedback on research-level lecture notes; beginning a research project in Spring 2027.
+* Summer 2026: MCURE (Mathematical and Computational Undergraduate Research Experience), Colorado College
+  * Supervisor: Dr. Molly Moran
+  * Research on the Define-Combine Procedure for redistricting; proved the continuous version of the main theorem, synthesized the literature, and co-wrote the manuscript.
+
 Work experience
 ======
 * Spring 2025 - Present: Undergraduate Mathematics Grader
