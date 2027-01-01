@@ -35,8 +35,6 @@ Skills
   * MATLAB
   * R
   * Maple
-  * Julia
-  * Rust
 * Miscellaneous Skills:
   * Git
   * LaTeX
