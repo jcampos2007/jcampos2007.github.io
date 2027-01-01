@@ -26,7 +26,8 @@ The motivation of my interests can be broadly summarized by one main question: h
 
 Spinor Geometry
 ------
-Yay 1
+The [Stiefel-Whitney classes](https://en.wikipedia.org/wiki/Stiefel%E2%80%93Whitney_class) of a Riemannian manifold $$M$$ are a set of topological invariants $$w_i(M)$$ of the tangent bundle $$TM$$, indexed by $$i=0,\dots,n$$, where $$n$$ is the rank of the tangent bundle. A nonvanishing Stiefel-Whitney class, say $$w_i(M)\ne[0]$$, implies the nonexistence of a certain continuous structure along the manifold. The most famous example is a nonzero first Stiefel-Whitney class: if $$w_1(M)\ne[0]$$, then the manifold $$M$$ is nonorientable. An orientable Riemannian manifold $$M$$ may be equipped with a spin structure if and only if the second Stiefel-Whitney class $$w_2(M)$$ vanishes, and a spin manifold is the manifold $$M$$ equipped with this structure. I am particularly interested in $$\mathrm{Spin}(4)$$ manifolds, which admit a left and right decomposition of the spin group $$\mathrm{Spin}(4)\simeq\mathrm{SU}_{-}(2)\times\mathrm{SU}_{+}(2)$$, which allows any spinor $$\psi$$ to be written as $$\psi=\psi^{-}+\psi^{+}$$, where $$\psi^{+}$$ is self-dual and $$\psi^{-}$$ is anti-self-dual. This decomposition leads to irreducible representations $$(j_{-}, j_{+})$$ of the spin group $$\mathrm{Spin}(4)$$, labeled by
+two $$\mathrm{SU}(2)$$ spins $$j_{-}=\frac{p}{2}$$ and $$j_{+}=\frac{q}{2}$$, where $$p,q$$ are non-negative integers. 
 
 Spectral Geometry
 ------
